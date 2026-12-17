@@ -39,16 +39,6 @@ Flake for the aarch64 NixOS VM (Umbriel + Noctalia v5).
    sudo nixos-rebuild switch --flake .#VM
    ```
 
-## Login
-
-- User: `samyak`
-- Password: `1234`
-- Default session: `umbriel` (choose **Plasma** at SDDM if you need the fallback desktop).
-
-The password is set declaratively with `users.mutableUsers = false` and a hashed
-password in `modules/hosts/VM/configuration.nix`, so it will be `1234` after every
-rebuild. Change the hash there if you want a different password.
-
 ## Note
 
 Umbriel's keybinds replace the packaged defaults. Add any keys you want back
