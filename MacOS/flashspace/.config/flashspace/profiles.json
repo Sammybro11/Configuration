@@ -1,0 +1,164 @@
+{
+  "profiles" : [
+    {
+      "id" : "DEC3A1E7-FBCB-44D4-ADE2-4B0B5DECDCBB",
+      "name" : "Default",
+      "workspaces" : [
+        {
+          "apps" : [
+            {
+              "bundleIdentifier" : "dev.zed.Zed",
+              "iconPath" : "/Applications/Zed.app/Contents/Resources/Zed.icns",
+              "name" : "Zed"
+            },
+            {
+              "bundleIdentifier" : "com.superlogical.rex",
+              "iconPath" : "/Applications/Rex Beta.app/Contents/Resources/App Icon Beta.icns",
+              "name" : "Rex Beta"
+            },
+            {
+              "bundleIdentifier" : "com.mitchellh.ghostty",
+              "iconPath" : "/Applications/Ghostty.app/Contents/Resources/Ghostty.icns",
+              "name" : "Ghostty"
+            },
+            {
+              "bundleIdentifier" : "ai.opencode.desktop",
+              "iconPath" : "/Applications/OpenCode.app/Contents/Resources/icon.icns",
+              "name" : "OpenCode"
+            }
+          ],
+          "display" : "Built-in Retina Display",
+          "id" : "C3809FA1-1A8F-4E67-BC1F-D73D193950BD",
+          "name" : "Coding",
+          "openAppsOnActivation" : false,
+          "shortcut" : "opt+`",
+          "symbolIconName" : "list.bullet.rectangle.fill"
+        },
+        {
+          "apps" : [
+            {
+              "bundleIdentifier" : "com.apple.Safari",
+              "iconPath" : "/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/Resources/AppIconUpdated.icns",
+              "name" : "Safari"
+            },
+            {
+              "bundleIdentifier" : "app.zen-browser.zen",
+              "iconPath" : "/Applications/Zen.app/Contents/Resources/firefox.icns",
+              "name" : "Zen"
+            },
+            {
+              "bundleIdentifier" : "com.cloudflare.1dot1dot1dot1.macos",
+              "iconPath" : "/Applications/Cloudflare WARP.app/Contents/Resources/AppIcon.icns",
+              "name" : "Cloudflare WARP"
+            }
+          ],
+          "display" : "Built-in Retina Display",
+          "id" : "315CFE2F-D62C-4A24-9025-C49EA8B0611D",
+          "name" : "Browsing",
+          "openAppsOnActivation" : false,
+          "shortcut" : "opt+2",
+          "symbolIconName" : "safari.fill"
+        },
+        {
+          "apps" : [
+            {
+              "bundleIdentifier" : "com.adibhanna.zennotes",
+              "iconPath" : "/Applications/ZenNotes.app/Contents/Resources/icon.icns",
+              "name" : "ZenNotes"
+            },
+            {
+              "bundleIdentifier" : "com.learnharness.LearnHarness",
+              "iconPath" : "/Applications/LearnHarness.app/Contents/Resources/icon.icns",
+              "name" : "LearnHarness"
+            },
+            {
+              "bundleIdentifier" : "com.remarkable.desktop",
+              "iconPath" : "/Applications/reMarkable.app/Contents/Resources/remarkable.icns",
+              "name" : "reMarkable"
+            },
+            {
+              "bundleIdentifier" : "com.apple.iBooksX",
+              "iconPath" : "/System/Applications/Books.app/Contents/Resources/AppIcon.icns",
+              "name" : "Books"
+            }
+          ],
+          "display" : "Built-in Retina Display",
+          "id" : "F73ADB08-4845-46E3-A99A-D5514A7A5074",
+          "name" : "Knowledge",
+          "openAppsOnActivation" : false,
+          "shortcut" : "opt+1",
+          "symbolIconName" : "books.vertical.fill"
+        },
+        {
+          "apps" : [
+            {
+              "bundleIdentifier" : "net.whatsapp.WhatsApp",
+              "iconPath" : "/Applications/WhatsApp.app/Contents/Resources/AppIcon.icns",
+              "name" : "‎WhatsApp"
+            },
+            {
+              "bundleIdentifier" : "com.hnc.Discord",
+              "iconPath" : "/Applications/Discord.app/Contents/Resources/electron.icns",
+              "name" : "Discord"
+            },
+            {
+              "bundleIdentifier" : "org.zulip.zulip-electron",
+              "iconPath" : "/Applications/Zulip.app/Contents/Resources/icon.icns",
+              "name" : "Zulip"
+            }
+          ],
+          "display" : "Built-in Retina Display",
+          "id" : "CA9CF5E5-FA70-4124-AC57-B1221E9F32BB",
+          "name" : "Social",
+          "openAppsOnActivation" : false,
+          "shortcut" : "opt+3",
+          "symbolIconName" : "rectangle.3.group.bubble.fill"
+        },
+        {
+          "apps" : [
+            {
+              "bundleIdentifier" : "com.apple.Music",
+              "iconPath" : "/System/Applications/Music.app/Contents/Resources/AppIcon.icns",
+              "name" : "Music"
+            },
+            {
+              "bundleIdentifier" : "com.spotify.client",
+              "iconPath" : "/Applications/Spotify.app/Contents/Resources/AppIcon.icns",
+              "name" : "Spotify"
+            }
+          ],
+          "display" : "Built-in Retina Display",
+          "id" : "64466025-A87D-4B94-AE43-6E4DEA8A2135",
+          "name" : "Music",
+          "openAppsOnActivation" : false,
+          "shortcut" : "opt+4",
+          "symbolIconName" : "music.note"
+        },
+        {
+          "apps" : [
+            {
+              "bundleIdentifier" : "org.aseprite.Aseprite",
+              "iconPath" : "/Applications/Aseprite.app/Contents/Resources/Aseprite.icns",
+              "name" : "Aseprite"
+            },
+            {
+              "bundleIdentifier" : "com.apple.Preview",
+              "iconPath" : "/System/Applications/Preview.app/Contents/Resources/AppIcon.icns",
+              "name" : "Preview"
+            },
+            {
+              "bundleIdentifier" : "com.hnc.Discord",
+              "iconPath" : "/Applications/Discord.app/Contents/Resources/electron.icns",
+              "name" : "Discord"
+            }
+          ],
+          "display" : "Built-in Retina Display",
+          "id" : "FC27BF62-F846-473A-A5C4-2BFBD1D0508D",
+          "name" : "Art",
+          "openAppsOnActivation" : false,
+          "shortcut" : "opt+0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+    "$schema": "https://opencode.ai/config.json",
+    // Defualts
+    "shell": "/bin/zsh",
+    "model": "Opencode/deepseek-v4.1-flash",
+    "permissions": [
+        // Shell and Edits actions always ask
+        { "action": "shell", "resource": "*", "effect": "ask" },
+        { "action": "edit", "resource": "*", "effect": "ask"},
+        // Allowed Trivials
+        { "action": "read", "resource": "*", "effect": "allow" },
+            // Git Reads
+        { "action": "shell", "resource": "git status *", "effect": "allow" },
+        { "action": "shell", "resource": "git diff *", "effect": "allow" },
+        { "action": "shell", "resource": "git log *", "effect": "allow" },
+        { "action": "shell", "resource": "git show *", "effect": "allow" },
+            // Listing
+        { "action": "shell", "resource": "ls *", "effect": "allow" },
+        { "action": "shell", "resource": "ll *", "effect": "allow" },
+        { "action": "shell", "resource": "la *", "effect": "allow" },
+        { "action": "shell", "resource": "find *", "effect": "allow" },
+        { "action": "shell", "resource": "grep *", "effect": "allow" },
+            // Reading Outputs
+        { "action": "shell", "resource": "head *", "effect": "allow" },
+        { "action": "shell", "resource": "tail *", "effect": "allow" },
+        { "action": "shell", "resource": "sed -n *", "effect": "allow" },
+            // SQL
+        { "action": "shell", "resource": "sqlite3 -readonly *", "effect": "allow"},
+            // Help
+        { "action": "shell", "resource": "* --help *", "effect": "allow" },
+        // Ask
+        { "action": "shell", "resource": "git commit *", "effect": "ask" },
+        // Denied always
+        { "action": "read", "resource": "*.env", "effect": "deny" },
+        { "action": "shell", "resource": "*.env *", "effect": "deny" },
+        { "action": "shell", "resource": "git push *", "effect": "deny" },
+    ],
+    "lsp": {
+        "pyright": {
+            "command": ["pyright-langserver", "--stdio"],
+            "extensions": [".py", ".pyi"]
+        },
+        "ruff": {
+            "command": ["ruff", "server"],
+            "extensions": [".py", ".pyi"]
+        },
+        "rust": {
+            "command": ["rust-analyzer"],
+            "extensions": [".rs"]
+        },
+        "typst": {
+            "command": ["tinymist"],
+            "extensions": [".typ", ".typc"]
+        }
+    },
+    "mcp": {
+        "servers": {
+            "alphaxiv": {
+                "type": "remote",
+                "url": "https://api.alphaxiv.org/mcp/v1"
+            }
+        }
+    }
+}

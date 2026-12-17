@@ -1,0 +1,133 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "project_panel": {
+    "dock": "right"
+  },
+  "outline_panel": {
+    "dock": "right"
+  },
+  "collaboration_panel": {
+    "dock": "right"
+  },
+  "context_servers": {
+    // Hassle to setup Github MCP server with Ouath Coarse Authentication
+    // "mcp-server-github": {
+    //   "enabled": true,
+    //   "remote": false,
+    //   "settings": {
+    //     "read_only": true, // Uncomment section below if toggled.
+    //     "toolsets": ["repos", "issues", "pull_requests"]
+    //   }
+    // },
+    "mcp-server-context7": {
+      "enabled": true,
+      "remote": false,
+      "settings": {
+        "context7_api_key": "" // Required only if I need alot of API Calls
+      }
+    }
+  },
+  "which_key": {
+    "enabled": true
+  },
+  "cli_default_open_behavior": "new_window",
+  "git_panel": {
+    "dock": "right",
+    "tree_view": true
+  },
+  "diff_view_style": "unified",
+  "git": {
+    "diff_base": "head"
+  },
+  "autosave": "on_focus_change",
+  "terminal": {
+    "font_family": "JetBrainsMono Nerd Font"
+  },
+  "vim_mode": true,
+  "icon_theme": {
+    "mode": "light",
+    "light": "Colored Zed Icons Theme Light",
+    "dark": "Material Icon Theme"
+  },
+  "ui_font_family": "JetBrains Mono",
+  "ui_font_size": 16,
+  "buffer_font_size": 16,
+  "theme": {
+    "mode": "dark",
+    "light": "Kanagawa Lotus",
+    "dark": "Kanagawa Dragon",
+  },
+  "agent": {
+    "dock": "left",
+    "tool_permissions": {
+      "tools": {
+        "skill": {
+          "default": "allow"
+        },
+        "fetch": {
+          "default": "allow"
+        },
+        "terminal": {
+          "default": "confirm", // No vibe coding
+          "always_allow": [
+            { // Pattern for listing, reading or checking files.
+              "pattern": "^(ls|cat|echo|grep|ste|ruff|head|tail)\\b"
+            }
+          ],
+          "always_confirm": [
+            { // Protecting terminal access of Keys (Extra Safety)
+              "pattern": "\\.ssh|id_rsa|id_ed25519|\\.env|\\.pem|credentials|\\.aws"
+            }
+          ]
+        }
+        // "mcp:mcp-server-github:add_issue_comment": { "default": "confirm" },
+        // "mcp:mcp-server-github:create_pull_request_review": { "default": "confirm" },
+        // "mcp:mcp-server-github:create_pull_request": { "default": "confirm" },
+        // "mcp:mcp-server-github:update_pull_request": { "default": "confirm" },
+        // "mcp:mcp-server-github:create_or_update_file": { "default": "confirm" },
+        // "mcp:mcp-server-github:push_files": { "default": "confirm" },
+        // "mcp:mcp-server-github:create_branch": { "default": "confirm" },
+        // "mcp:mcp-server-github:merge_pull_request": { "default": "deny" }
+      }
+    },
+    "show_turn_stats": true,
+    "use_modifier_to_send": true,
+    "play_sound_when_agent_done": "when_hidden",
+    "single_file_review": true,
+    "threads_sidebar": {
+      "auto_open": false
+    },
+    "favorite_models": [],
+    "default_profile": "ask",
+    "default_model": {
+      "effort": "low",
+      "provider": "opencode",
+      "model": "go/deepseek-v4.1-flash",
+      "enable_thinking": true,
+    },
+    "inline_assistant_model": {
+      "provider": "opencode",
+      "model": "glm-5.3-flash",
+    },
+    "subagent_model": {
+        "provider": "opencode",
+        "model": "glm-5.3-flash",
+    }
+  },
+  "language_models": {
+    "opencode": {
+      "show_go_models": true,
+      "show_zen_models": true
+    },
+    "openai_compatible": {
+
+    }
+  },
+}

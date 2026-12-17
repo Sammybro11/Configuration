@@ -1,0 +1,22 @@
+# ~/.config/zsh/.zshenv
+
+# XDG Directories
+export XDG_CONFIG_HOME="${${XDG_CONFIG_HOME:-$HOME/.config}%/}"
+export XDG_CACHE_HOME="${${XDG_CACHE_HOME:-$HOME/.cache}%/}"
+export XDG_DATA_HOME="${${XDG_DATA_HOME:-$HOME/.local/share}%/}"
+export XDG_STATE_HOME="${${XDG_STATE_HOME:-$HOME/.local/state}%/}"
+
+# Editor
+export EDITOR=nvim
+export VISUAL=nvim
+
+# Pager
+command -v bat >/dev/null 2>&1 && export MANPAGER="bat -l man -p"
+
+# NOTE: Add GPG when needed
+# [[ -t 0 ]] && export GPG_TTY=$(tty)
+
+# PATH
+typeset -U path PATH
+path=("$HOME/.local/bin" $path)
+[[ -r "$HOME/.cargo/env" ]] && . "$HOME/.cargo/env"

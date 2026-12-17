@@ -1,0 +1,16 @@
+worktree-path = "{{ repo_path }}/../{{ branch | sanitize }}"
+
+[[post-start]]
+copy = "wt step copy-ignored"
+
+[projects."github.com/Sammybro11/CliffordMCMC"]
+worktree-path = "{{ repo_path }}/../{{ branch | sanitize }}"
+
+[projects."/Users/samyakrai/Work/LuaProjects/critic.nvim/.bare"]
+worktree-path = "{{ repo_path }}/../{{ branch | sanitize }}"
+
+[projects."/Users/samyakrai/Work/Random/RexBoard/.bare"]
+worktree-path = "{{ repo_path }}/../{{ branch | sanitize }}"
+
+[projects."/Users/samyakrai/Work/Random/TizaBoard/.bare"]
+worktree-path = "{{ repo_path }}/../{{ branch | sanitize }}"
