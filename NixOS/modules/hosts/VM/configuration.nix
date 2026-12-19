@@ -13,9 +13,18 @@
 	opencode
 	fastfetch
 	dust
+	wget
     ];
 
     nix.settings.experimental-features = [ "nix-command" "flakes" ];
+
+    programs.zsh.enable = true;
+
+    users.users.samyak = {
+        isNormalUser = true;
+        extraGroups = [ "wheel" "networkmanager" ];
+	shell = pkgs.zsh;
+    };
 
     boot.loader.systemd-boot.enable = true;
     boot.loader.efi.canTouchEfiVariables = true;
@@ -44,10 +53,6 @@
     services.spice-vdagentd.enable = true;
     services.spice-webdavd.enable = true;
     
-    users.users.samyak = {
-        isNormalUser = true;
-        extraGroups = [ "wheel" "networkmanager" ];
-    };
 
     system.stateVersion = "27.05";
   };
