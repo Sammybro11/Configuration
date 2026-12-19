@@ -36,7 +36,7 @@
           };
 
           keybinds = {
-            "Alt+Return" = "spawn ${lib.getExe pkgs.kitty}";
+            "Alt+Return" = "spawn ${lib.getExe pkgs.ghostty}";
             "Mod+Q" = "window-close";
             "Alt" = "spawn ${noctalia} msg panel-toggle launcher";
             "Alt+O" = "overview-toggle";

@@ -3,7 +3,7 @@
     system = "aarch64-linux";
     modules = [
       self.nixosModules.VMConfiguration
-      ../../../hardware-configuration.nix
+      self.nixosModules.VMHardware
     ];
   };
 }

@@ -6,11 +6,16 @@
     ];
 
     environment.systemPackages = with pkgs; [
-        pkgs.librewolf
+        librewolf
+	zsh
         neovim
 	git
 	opencode
+	fastfetch
+	dust
     ];
+
+    nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
     boot.loader.systemd-boot.enable = true;
     boot.loader.efi.canTouchEfiVariables = true;
@@ -28,6 +33,12 @@
     services.displayManager.sddm.enable = true;
     services.displayManager.defaultSession = "umbriel";
     services.desktopManager.plasma6.enable = true;
+
+    nix.gc = {
+	automatic = true;
+	dates = "weekly";
+	options = "--delete-older-than 7d";
+    };
 
     # UTM shared folder / clipboard support
     services.spice-vdagentd.enable = true;
