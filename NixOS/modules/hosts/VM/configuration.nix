@@ -6,6 +6,7 @@
         pkgs.librewolf
         neovim
 	git
+	opencode
     ];
 
     boot.loader.systemd-boot.enable = true;
