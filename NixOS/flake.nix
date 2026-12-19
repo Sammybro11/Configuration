@@ -8,6 +8,12 @@
     import-tree.url = "github:vic/import-tree";
 
     wrapper-modules.url = "github:nix-community/nix-wrapper-modules";
+
+    # Home manager
+    home-manager = {
+	url = "github:nix-community/home-manager";
+  	inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = inputs:

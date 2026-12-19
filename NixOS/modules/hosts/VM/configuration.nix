@@ -1,6 +1,9 @@
 { self, ... }: {
   flake.nixosModules.VMConfiguration = { pkgs, ... }: {
-    imports = [ self.nixosModules.umbriel ];
+    imports = [ 
+	self.nixosModules.umbriel
+	self.nixosModules.home
+    ];
 
     environment.systemPackages = with pkgs; [
         pkgs.librewolf

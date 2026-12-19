@@ -1,15 +1,16 @@
-# SharedNix
+# Dendritic Flakes NixOS Configuration
 
 Flake for the aarch64 NixOS VM (Umbriel + Noctalia v5).
 
 ```text
-/Users/samyakrai/Configuration/SharedNix/
+Configuration/NixOS
 ├── flake.nix
-├── hardware-configuration.nix        # replace with VM-generated file
+├── hardware-configuration.nix
 ├── README.md
 └── modules/
     ├── features/
     │   ├── noctalia.nix
+    │   ├── home.nix
     │   └── umbriel.nix
     └── hosts/
         └── VM/
@@ -17,29 +18,6 @@ Flake for the aarch64 NixOS VM (Umbriel + Noctalia v5).
             └── default.nix
 ```
 
-## Before rebuilding
+## Miscellaneous Notes
 
-1. Replace `hardware-configuration.nix` with the new VM's generated config:
-
-   In the installed VM:
-
-   ```bash
-   nixos-generate-config --show-hardware-config
-   ```
-
-   Paste the output into `hardware-configuration.nix`, replacing the placeholder.
-
-2. Copy the flake into the VM if you are not using the shared folder directly:
-
-   ```bash
-   cp -r /path/to/SharedNix ~/Configuration
-   cd ~/Configuration
-   git init
-   git add -A
-   sudo nixos-rebuild switch --flake .#VM
-   ```
-
-## Note
-
-Umbriel's keybinds replace the packaged defaults. Add any keys you want back
-from Umbriel's `examples/config.toml`.
+Flakes evaluate from the Git-tracked file set, not the raw directory. Untracked files aren’t copied into the flake source.
