@@ -21,11 +21,6 @@
 	      options = [ "fmask=0077" "dmask=0077" ];
 	    };
 
-	  fileSystems."/mnt/share" =
-	    { device = "share";
-	      fsType = "9p";
-	    };
-
 	  swapDevices = [ ];
 
 	  nixpkgs.hostPlatform = lib.mkDefault "aarch64-linux";

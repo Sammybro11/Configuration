@@ -24,6 +24,7 @@
         isNormalUser = true;
         extraGroups = [ "wheel" "networkmanager" ];
 	shell = pkgs.zsh;
+        initialPassword = "1234";
     };
 
     boot.loader.systemd-boot.enable = true;
