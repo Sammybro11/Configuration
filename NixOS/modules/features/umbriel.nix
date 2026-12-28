@@ -22,7 +22,13 @@
             xwayland = true;
           };
 
+	  output."Virtual-1" = {
+		mode = "1920x1080@60";
+		scale = 1.0;
+	};
+
           input.keyboard.layout = "us";
+	      input.touchpad.natural_scroll = true;
 
           layout = {
             gap = 5;

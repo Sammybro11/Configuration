@@ -7,13 +7,14 @@
 
     environment.systemPackages = with pkgs; [
         librewolf
+	wget
 	zsh
         neovim
 	git
 	opencode
 	fastfetch
 	dust
-	wget
+	btop
     ];
 
     nix.settings.experimental-features = [ "nix-command" "flakes" ];

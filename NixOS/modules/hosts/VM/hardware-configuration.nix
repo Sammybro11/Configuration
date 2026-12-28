@@ -1,28 +1,28 @@
 {self, inputs, ... }: {
-   flake.nixosModules.VMHardware = { config, lib, pkgs, modulesPath, ... }:
+	flake.nixosModules.VMHardware = { config, lib, pkgs, modulesPath, ... }:
 	{
-	  imports =
-	    [ (modulesPath + "/profiles/qemu-guest.nix")
-	    ];
+		imports =
+			[ (modulesPath + "/profiles/qemu-guest.nix")
+			];
 
-	  boot.initrd.availableKernelModules = [ "xhci_pci" "virtio_pci" "usbhid" "usb_storage" "sr_mod" ];
-	  boot.initrd.kernelModules = [ ];
-	  boot.kernelModules = [ ];
-	  boot.extraModulePackages = [ ];
+		boot.initrd.availableKernelModules = [ "xhci_pci" "virtio_pci" "usbhid" "usb_storage" "sr_mod" ];
+		boot.initrd.kernelModules = [ ];
+		boot.kernelModules = [ ];
+		boot.extraModulePackages = [ ];
 
-	  fileSystems."/" =
-	    { device = "/dev/disk/by-uuid/c24664c9-c9dd-4ec6-bdeb-d1a5de83ad8e";
-	      fsType = "ext4";
-	    };
+		fileSystems."/" =
+		{ device = "/dev/disk/by-uuid/e5dbbf5b-9cd2-4fe3-aafd-43c025afca0f";
+			fsType = "ext4";
+		};
 
-	  fileSystems."/boot" =
-	    { device = "/dev/disk/by-uuid/2D58-F8F3";
-	      fsType = "vfat";
-	      options = [ "fmask=0077" "dmask=0077" ];
-	    };
+		fileSystems."/boot" =
+		{ device = "/dev/disk/by-uuid/5EFA-7969";
+			fsType = "vfat";
+			options = [ "fmask=0022" "dmask=0022" ];
+		};
 
-	  swapDevices = [ ];
+		swapDevices = [ ];
 
-	  nixpkgs.hostPlatform = lib.mkDefault "aarch64-linux";
+		nixpkgs.hostPlatform = lib.mkDefault "aarch64-linux";
 	};
 }

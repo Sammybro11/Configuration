@@ -42,6 +42,53 @@
           };
         };
 
+	programs.git = {
+		enable = true;
+		settings = {
+			user.name = "Samyak";
+			user.email = "srai890890@gmail.com";
+			credential."https://github.com".helper = "store";
+		};
+	};
+
+        programs.neovim = {
+          enable = true;
+          defaultEditor = true;
+          initLua = builtins.readFile ./nvim/init.lua;
+
+          plugins = with pkgs.vimPlugins; [
+            rose-pine
+            mini-nvim
+            nvim-lspconfig
+            (nvim-treesitter.withPlugins (p: with p; [
+              bash
+              css
+              dockerfile
+              go
+              html
+              http
+              javascript
+              json
+              lua
+              markdown
+              markdown_inline
+              nix
+              query
+              rust
+              tsx
+              typescript
+              vim
+              vimdoc
+            ]))
+          ];
+
+          extraPackages = with pkgs; [
+            nixd
+            alejandra
+            wl-clipboard
+          ];
+        };
+
         programs.zsh = {
           enable = true;
 
@@ -102,6 +149,7 @@
         };
 
         xdg.configFile = {
+          "nvim/lua".source = ./nvim/lua;
           "zsh/aliases.zsh".source = ./zsh/aliases.zsh;
           "zsh/bindings.zsh".source = ./zsh/bindings.zsh;
           "zsh/tools.zsh".source = ./zsh/tools.zsh;
